@@ -37,7 +37,7 @@ function UserSelect(props: UserSelectProps) {
       return res;
     });
     // Prefer typed hooks like useAppDispatch instead of plain useDispatch to get correct types
-    dispatch({ type: 'CHANGE_TODO', payload: changedTodos });
+    dispatch({ type: 'CHANGE_TODO', payload: changedTodos }); // Should be CHANGE_TODOS instead of CHANGE_TODO to match the reducer case in store/index.ts.
   };
 
   return (
